@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nébula — Plateforme freelance premium</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<template id="__bundler_thumbnail" data-bg-color="#1a1536">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="tn-body" cx="40%" cy="35%" r="70%">
+        <stop offset="0%" stop-color="#b49ed6"/>
+        <stop offset="60%" stop-color="#6a4a9a"/>
+        <stop offset="100%" stop-color="#2a1a4a"/>
+      </radialGradient>
+      <linearGradient id="tn-ring" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f0c574"/>
+        <stop offset="50%" stop-color="#ffe08a"/>
+        <stop offset="100%" stop-color="#c88020"/>
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="800" fill="#1a1536"/>
+    <!-- scattered stars -->
+    <g fill="#f5ecd8">
+      <circle cx="180" cy="140" r="3"/><circle cx="320" cy="90" r="2"/><circle cx="520" cy="180" r="2.5"/>
+      <circle cx="780" cy="110" r="3"/><circle cx="980" cy="200" r="2"/><circle cx="1080" cy="140" r="2.5"/>
+      <circle cx="140" cy="640" r="2.5"/><circle cx="380" cy="680" r="3"/><circle cx="620" cy="700" r="2"/>
+      <circle cx="860" cy="660" r="2.5"/><circle cx="1050" cy="620" r="3"/>
+      <circle cx="240" cy="380" r="2"/><circle cx="1000" cy="420" r="2.5"/>
+    </g>
+    <g fill="#f0c574">
+      <circle cx="420" cy="240" r="2.5"/><circle cx="720" cy="540" r="3"/><circle cx="280" cy="500" r="2"/>
+    </g>
+    <!-- Saturn -->
+    <ellipse cx="600" cy="400" rx="260" ry="40" fill="none" stroke="url(#tn-ring)" stroke-width="18" opacity="0.9"/>
+    <circle cx="600" cy="400" r="150" fill="url(#tn-body)"/>
+    <ellipse cx="560" cy="360" rx="40" ry="18" fill="#ffe08a" opacity="0.35"/>
+    <path d="M 340,400 Q 600,500 860,400" fill="none" stroke="url(#tn-ring)" stroke-width="18" opacity="0.95"/>
+    <!-- Nébula wordmark -->
+    <text x="600" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="64" font-style="italic" fill="#f5ecd8" letter-spacing="8">Nébula</text>
+  </svg>
+</template>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script>
+// Console easter egg — welcome to the cosmos
+(function(){
+  var art = [
+    "",
+    "          ✦     .   ·   ✦    ",
+    "      .     .─────.      ✦  ",
+    "    ✦     ╱ ◉   ◉ ╲    .    ",
+    "   .     │  ▁   ▁  │   ✦    ",
+    "     ✦   │   ╰─╯   │        ",
+    "       . ╲_________╱   .    ",
+    "    ─────·─────────·──────  ",
+    "      ✦     .    ·    ✦     ",
+    ""
+  ].join("\n");
+  var titleCss = "color:#f0c574;font:600 14px system-ui;padding:4px 0;";
+  var bodyCss  = "color:#b49ed6;font:400 12px system-ui;";
+  var fineCss  = "color:#8b7ca8;font:400 11px system-ui;font-style:italic;";
+  console.log("%c✦ Bienvenue dans Nébula ✦", titleCss);
+  console.log("%c" + art, "color:#f0c574;font-family:monospace;font-size:11px;line-height:1.2;");
+  console.log("%cLes meilleurs freelances vivent entre les étoiles.", bodyCss);
+  console.log("%cPsst — la planète en haut à droite cligne de l'œil. Et cette constellation cachée en bas à gauche ? Passez la souris dessus.", fineCss);
+  console.log("%cOn recrute ✦ hello@nebula.fr", "color:#f0c574;font:500 12px system-ui;");
+})();
+</script>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="text/babel" src="cosmos.jsx"></script>
+<script type="text/babel" src="data.jsx"></script>
+<script type="text/babel" src="shared.jsx"></script>
+<script type="text/babel" src="page_home.jsx"></script>
+<script type="text/babel" src="page_search.jsx"></script>
+<script type="text/babel" src="page_profile.jsx"></script>
+<script type="text/babel" src="page_work.jsx"></script>
+<script type="text/babel" src="page_other.jsx"></script>
+<script type="text/babel" src="auth.jsx"></script>
+
+<script type="text/babel">
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "accentHue": 103,
+  "cosmicDensity": 0,
+  "displayFont": "Fraunces"
+}/*EDITMODE-END*/;
+
+const App = () => {
+  // Persistent page state (survives refresh)
+  const [page, setPage] = React.useState(() => localStorage.getItem("nebula-page") || "home");
+  const [freelancerId, setFreelancerId] = React.useState(() => localStorage.getItem("nebula-fid") || null);
+  const [searchQuery, setSearchQuery] = React.useState("");
+  const [searchCat, setSearchCat] = React.useState(null);
+  const [authMode, setAuthMode] = React.useState(null);
+
+  // Tweaks
+  const [tweaks, setTweaks] = React.useState(TWEAK_DEFAULTS);
+  const [tweaksOpen, setTweaksOpen] = React.useState(false);
+  const [tweaksAvailable, setTweaksAvailable] = React.useState(false);
+
+  React.useEffect(() => { localStorage.setItem("nebula-page", page); }, [page]);
+  React.useEffect(() => { if (freelancerId) localStorage.setItem("nebula-fid", freelancerId); }, [freelancerId]);
+
+  // Apply accent hue to gold variable
+  React.useEffect(() => {
+    const hue = tweaks.accentHue;
+    document.documentElement.style.setProperty("--gold", `oklch(0.82 0.12 ${hue})`);
+    document.documentElement.style.setProperty("--gold-soft", `oklch(0.88 0.1 ${hue})`);
+    document.documentElement.style.setProperty("--gold-deep", `oklch(0.72 0.13 ${hue})`);
+    document.documentElement.style.setProperty("--ff-display", `"${tweaks.displayFont}", Georgia, serif`);
+  }, [tweaks]);
+
+  // Tweak mode protocol
+  React.useEffect(() => {
+    const handler = (e) => {
+      if (e.data?.type === "__activate_edit_mode") setTweaksOpen(true);
+      if (e.data?.type === "__deactivate_edit_mode") setTweaksOpen(false);
+    };
+    window.addEventListener("message", handler);
+    window.parent.postMessage({ type: "__edit_mode_available" }, "*");
+    setTweaksAvailable(true);
+    return () => window.removeEventListener("message", handler);
+  }, []);
+
+  const updateTweak = (key, value) => {
+    setTweaks(prev => {
+      const next = { ...prev, [key]: value };
+      window.parent.postMessage({ type: "__edit_mode_set_keys", edits: { [key]: value } }, "*");
+      return next;
+    });
+  };
+
+  const handleNav = (p) => {
+    requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "instant" }));
+    setPage(p);
+  };
+  const openFreelancer = (id) => {
+    setFreelancerId(id);
+    requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "instant" }));
+    setPage("profile");
+  };
+
+  // Keyboard: Esc closes auth modal
+  React.useEffect(() => {
+    const handler = (e) => { if (e.key === "Escape" && authMode) setAuthMode(null); };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  }, [authMode]);
+
+  return (
+    <div className="page" data-screen-label={`0${["home","search","profile","work","enterprise","pricing"].indexOf(page)+1} ${page}`}>
+      <CosmicBackground density={tweaks.cosmicDensity} />
+      <Nav current={page} onNav={handleNav} onSignIn={setAuthMode} />
+
+      {page === "home" && (
+        <HomePage
+          onNav={handleNav}
+          onOpenFreelancer={openFreelancer}
+          onSignIn={setAuthMode}
+          setSearchQuery={setSearchQuery}
+          setSearchCat={setSearchCat}
+        />
+      )}
+      {page === "search" && (
+        <SearchPage onNav={handleNav} onOpenFreelancer={openFreelancer} initialQuery={searchQuery} initialCat={searchCat} />
+      )}
+      {page === "profile" && (
+        <ProfilePage freelancerId={freelancerId} onNav={handleNav} onSignIn={setAuthMode} />
+      )}
+      {page === "work" && <WorkPage onNav={handleNav} onSignIn={setAuthMode} />}
+      {page === "enterprise" && <EnterprisePage onNav={handleNav} onSignIn={setAuthMode} />}
+      {page === "pricing" && <PricingPage onSignIn={setAuthMode} />}
+
+      <Footer />
+
+      {authMode && <AuthModal mode={authMode} onClose={() => setAuthMode(null)} />}
+
+      {tweaksOpen && (
+        <div style={{
+          position: "fixed", bottom: 24, right: 24, width: 320,
+          background: "linear-gradient(180deg, var(--bg-elev), var(--bg-base))",
+          border: "1px solid var(--stroke-strong)",
+          borderRadius: "var(--r-lg)",
+          padding: 24,
+          zIndex: 200,
+          boxShadow: "var(--sh-md)",
+        }}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
+            <h3 style={{ fontFamily: "var(--ff-body)", fontSize: 14, textTransform: "uppercase", letterSpacing: "0.15em", color: "var(--gold)" }}>Tweaks</h3>
+            <button onClick={() => setTweaksOpen(false)} style={{ color: "var(--ink-muted)" }}>✕</button>
+          </div>
+
+          <div style={{ marginBottom: 20 }}>
+            <label className="label">Teinte accent ({Math.round(tweaks.accentHue)}°)</label>
+            <input type="range" min="0" max="360" value={tweaks.accentHue}
+              onChange={(e) => updateTweak("accentHue", Number(e.target.value))}
+              style={{ width: "100%", accentColor: "var(--gold)" }} />
+          </div>
+
+          <div style={{ marginBottom: 20 }}>
+            <label className="label">Densité cosmique</label>
+            <div style={{ display: "flex", gap: 6 }}>
+              {[[0, "Sobre"], [0.5, "Moyen"], [1, "Dense"], [2, "Ultra"]].map(([v, l]) => (
+                <button key={v} className={`chip ${tweaks.cosmicDensity === v ? "chip--active" : ""}`}
+                  onClick={() => updateTweak("cosmicDensity", v)}
+                  style={{ flex: 1, justifyContent: "center" }}>{l}</button>
+              ))}
+            </div>
+          </div>
+
+          <div>
+            <label className="label">Police d'affichage</label>
+            <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+              {["Fraunces", "Cormorant Garamond", "Playfair Display"].map(f => (
+                <button key={f} className={`chip ${tweaks.displayFont === f ? "chip--active" : ""}`}
+                  onClick={() => updateTweak("displayFont", f)}
+                  style={{ justifyContent: "flex-start", fontFamily: `"${f}", serif`, fontSize: 15 }}>
+                  {f}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>
